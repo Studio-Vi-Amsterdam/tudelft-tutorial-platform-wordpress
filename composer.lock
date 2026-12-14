@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "861e71c409271af73bc9f06e8ac2efe6",
+    "content-hash": "b990ab5ba821ffa6159c14d654017df2",
     "packages": [
         {
             "name": "composer/installers",
@@ -1245,15 +1245,15 @@
         },
         {
             "name": "wpackagist-plugin/svg-support",
-            "version": "2.6.4",
+            "version": "2.6.5",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/svg-support/",
-                "reference": "tags/2.6.4"
+                "reference": "tags/2.6.5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/svg-support.2.6.4.zip"
+                "url": "https://downloads.wordpress.org/plugin/svg-support.2.6.5.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
@@ -1263,15 +1263,15 @@
         },
         {
             "name": "wpackagist-plugin/updraftplus",
-            "version": "1.26.16",
+            "version": "1.26.17",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/updraftplus/",
-                "reference": "tags/1.26.16"
+                "reference": "tags/1.26.17"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/updraftplus.1.26.16.zip"
+                "url": "https://downloads.wordpress.org/plugin/updraftplus.1.26.17.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
@@ -1281,15 +1281,15 @@
         },
         {
             "name": "wpackagist-plugin/webp-converter-for-media",
-            "version": "6.7.4",
+            "version": "6.7.5",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/webp-converter-for-media/",
-                "reference": "tags/6.7.4"
+                "reference": "tags/6.7.5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/webp-converter-for-media.6.7.4.zip"
+                "url": "https://downloads.wordpress.org/plugin/webp-converter-for-media.6.7.5.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
@@ -1299,15 +1299,15 @@
         },
         {
             "name": "wpackagist-plugin/wordfence",
-            "version": "9.0.2",
+            "version": "9.2.1",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wordfence/",
-                "reference": "tags/9.0.2"
+                "reference": "tags/9.2.1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wordfence.9.0.2.zip"
+                "url": "https://downloads.wordpress.org/plugin/wordfence.9.2.1.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
@@ -1335,10 +1335,10 @@
         },
         {
             "name": "wpengine/advanced-custom-fields-pro",
-            "version": "6.8.12",
+            "version": "6.8.13",
             "dist": {
                 "type": "zip",
-                "url": "https://connect.advancedcustomfields.com/v2/plugins/composer_download?s=composer&p=pro&t=6.8.12"
+                "url": "https://connect.advancedcustomfields.com/v2/plugins/composer_download?s=composer&p=pro&t=6.8.13"
             },
             "require": {
                 "composer/installers": "~1.0 || ~2.0"
