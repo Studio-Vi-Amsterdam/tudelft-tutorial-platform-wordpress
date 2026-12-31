@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "861e71c409271af73bc9f06e8ac2efe6",
+    "content-hash": "4d9b0f402803a887de67240c256754a1",
     "packages": [
         {
             "name": "composer/installers",
@@ -1317,15 +1317,15 @@
         },
         {
             "name": "wpackagist-plugin/wordpress-seo",
-            "version": "28.8",
+            "version": "29.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wordpress-seo/",
-                "reference": "tags/28.8"
+                "reference": "tags/29.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wordpress-seo.28.8.zip"
+                "url": "https://downloads.wordpress.org/plugin/wordpress-seo.29.0.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
