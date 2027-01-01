@@ -65,7 +65,7 @@ use TuDelft\Theme\Modules\Course\Course;
                                     <a href="<?php the_permalink($course->ID); ?>" class="card-with-image">
                                         <div class="card-with-image__wrapper sm:flex">
                                             <figure class="card-with-image__image">
-																								<?= wp_get_attachment_image($image['ID'], [208, 280]); ?>
+																								<?= wp_get_attachment_image($image['ID'], [208, 280], false, ['loading' => 'lazy', 'decoding' => 'async']); ?>
 																						</figure>
                                             <div class="card-with-image__content">
                                                 <h3>COURSE <?php the_field('course_code', $course->ID); ?></h3>
