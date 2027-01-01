@@ -25,7 +25,9 @@ $image = get_field('tu-delft-image_image');
 							false,
 							[
 								'class' => !get_field('tu-delft-image_has_image_zoom') ? 'disable-zoom' : '',
-								'data-image-src' => $image['url']
+								'data-image-src' => $image['url'],
+								'loading' => 'lazy',
+								'decoding' => 'async'
 							]
 						);
 						?>

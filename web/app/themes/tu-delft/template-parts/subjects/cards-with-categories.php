@@ -59,7 +59,7 @@ use TuDelft\Theme\Modules\Subject\Subject;
                                                 if ( $image ) :
                                             ?>
                                             <figure class="card-with-image__image">
-                                                <?= wp_get_attachment_image($image['ID'], [208, 280]); ?>
+                                                <?= wp_get_attachment_image($image['ID'], [208, 280], false, ['loading' => 'lazy', 'decoding' => 'async']); ?>
                                             </figure>
                                             <?php endif; ?>
                                             <div class="card-with-image__content">
